@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.log
+*.jsonl
+*.parquet
+.env
+.venv/
+runs/
+orders/
+fits/
+collect/
+data/
